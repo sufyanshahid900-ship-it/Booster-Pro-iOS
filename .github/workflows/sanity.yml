@@ -1,9 +1,0 @@
-name: Sanity Linux
-on:
-  workflow_dispatch:
-  push:
-jobs:
-  sanity:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "linux runner works"
